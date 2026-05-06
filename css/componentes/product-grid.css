@@ -12,11 +12,17 @@ position: 20px;
 .highlight{
 grid-area: highlight;
 background-image: url(../../images/products/card_imagem.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
 }
 
 .sneaker-purple{
 grid-area: sneaker-purple;
 background-image: url(../../images/products/roxo-verde-grid.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
 }
 .model{
 grid-area: model;
@@ -35,7 +41,7 @@ background-image: url(../../images/products/futurista-grid.jpg);
 
 .sneaker-silver{
     grid-area: sneaker-silver;
-    background-image: url(../../images/products/moderno-grid.jpg)
+    background-image: url(../../images/products/moderno-grid.jpg);
 }
 
 .grid-section {
@@ -46,7 +52,7 @@ background-image: url(../../images/products/futurista-grid.jpg);
     "highlight highlight sneaker-purple sneaker-purple"
     "highlight highlight model sneaker-color"
     "sneaker-white sneaker-white model sneaker-silver";
-  gap: 20px;
+  gap: 30px;
 }
 
 .top1-content {
