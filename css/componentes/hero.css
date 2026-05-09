@@ -23,15 +23,25 @@
 
 .hero-content {
 color: #ffffff;
-max-width: 388px;
+max-width: 360px;
 text-align: center;
+}
+
+.hero-content h2{
+  font-size: 1.87rem;
+  margin-bottom: 0.5rem;
+  margin: 0 0 0.5rem;
+}
+
+.hero-content span{
+  font-size: 1.25rem;
+  font-weight: 400; 
 }
 
 .hero-buttons {
   display: flex;
   gap: 16px;
 }
-
 
 .hero-content .hero-title{
 font-size: 1.87rem;
