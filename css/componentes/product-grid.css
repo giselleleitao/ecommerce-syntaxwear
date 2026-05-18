@@ -80,3 +80,30 @@ background-image: url(../../images/products/futurista-grid.jpg);
   display: flex;
   gap: 12px;
 }
+
+@media (max-width: 768px) {
+    .grid-section{
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(5, auto);
+      grid-template-areas: "highlith highlight" 
+      "sneaker-white sneaker-white"
+      "model sneaker-color"
+      "model sneaker-silver"
+      "sneaker-purple sneaker-purple";
+      width: 100%;
+      gap: 625rem;
+    }
+}
+
+.highlight{
+  min-height: 500px;
+}
+
+.model{
+  min-height: 370px;
+}
+
+.sneaker-white, .sneaker-purple {
+  min-height: 190px;
+}
+

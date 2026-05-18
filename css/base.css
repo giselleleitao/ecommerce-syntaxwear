@@ -9,9 +9,15 @@ body{
 }
 
 main {
-  padding: 2.5rem 0 0;
+  padding: 2.5rem 0 2.5rem ;
   max-width: 1360px;
   margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  main {
+    padding: 0.625rem;
+  }
 }
 
 .btn{
@@ -29,3 +35,11 @@ main {
   border: 2px solid #ffffff;
   line-height: 23px;
 }
+
+.btn:hover{
+  background-color: #6329a2;
+  color: #ffffff;
+  border-color: #6329a2;
+}
+
+
