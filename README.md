@@ -57,4 +57,4 @@ Como este é um projeto estático, não há necessidade de compiladores ou servi
 Este projeto é para fins educacionais e de demonstração de portfólio. Todos os direitos de imagens e marca pertencem aos seus respectivos proprietários.
 
 ---
-Desenvolvido por [Seu Nome/GitHub]
+Desenvolvido por [Giselle /GitHub]
